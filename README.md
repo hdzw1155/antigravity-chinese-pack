@@ -1,6 +1,6 @@
-# Antigravity 官方桌面版深度汉化包 (v3.11 · 适配 2.40.0+)
+# Antigravity 官方桌面版深度汉化包 (v4.0 · 适配 2.41.1+)
 
-专为 **Google Antigravity 桌面版**（Antigravity 2.x / Hub，已适配 v2.40.0+）打造的全量深度中文汉化包：纯本地零依赖解包与增量注入，保留模型思考等级（`Low / Medium / High / Extra / Max / XHigh`）原生英文及外部插件扩展块，不破坏原生应用逻辑。
+专为 **Google Antigravity 桌面版**（Antigravity 2.x / Hub，已适配 v2.41.1+）打造的全量深度中文汉化包：纯本地零依赖解包与增量注入，保留模型思考等级（`Low / Medium / High / Extra / Max / XHigh`）原生英文及外部插件扩展块，不破坏原生应用逻辑。
 
 ---
 
@@ -26,7 +26,7 @@
 ## 🚀 安装与使用
 
 ### 方式一：下载单文件 `.exe` 安装程序（最简单）
-前往右侧 [Releases](https://github.com/hdzw1155/antigravity-chinese-pack/releases) 下载最新版 `Antigravity-Chinese-Pack-v3.11-Setup.exe`，双击即可自动解包、汉化并重启 Antigravity（无需额外安装 Node.js）。
+前往右侧 [Releases](https://github.com/hdzw1155/antigravity-chinese-pack/releases) 下载最新版 `Antigravity-Chinese-Pack-v4.0-Setup.exe`，双击即可自动解包、汉化并重启 Antigravity（无需额外安装 Node.js）。
 
 ### 方式二：双击一键完成（推荐源码运行，自动处理 `app.asar` 占用）
 直接双击运行 [`一键汉化并重启.bat`](一键汉化并重启.bat)，脚本会自动关闭 Antigravity、解包并注入汉化包、切换 `app.asar` 并立即重开 Antigravity。
@@ -53,6 +53,6 @@ powershell -ExecutionPolicy Bypass -File ".\install.ps1" -Action Restore -Restar
 - `一键汉化并重启.bat`：Windows 双击一键汉化并重启入口
 - `install.ps1`：一键解包、安装、更新修复与还原管理脚本
 - `asar-unpack.js`：纯 Node.js 零依赖 ASAR 解包器
-- `zh-CN.js`：核心翻译词典与动态模式规则库（v3.11 · 已适配 v2.40.0+）
+- `zh-CN.js`：核心翻译词典与动态模式规则库（v4.0 · 已适配 v2.41.1+）
 - `menu.js`：原生菜单、系统托盘、上下文右键菜单与对话框拦截器
 - `src/SetupLauncher.cs` & `scripts/build-exe.ps1`：单文件 `.exe` 安装器源码与构建脚本

@@ -90,7 +90,7 @@ if ($Action -eq "Restore") {
 }
 
 Write-Host "=============================================" -ForegroundColor Cyan
-Write-Host "   Antigravity 深度中文汉化包 (v3.11 · 适配 2.40+) 安装器" -ForegroundColor Cyan
+Write-Host "   Antigravity 深度中文汉化包 (v4.0 · 适配 2.41+) 安装器" -ForegroundColor Cyan
 Write-Host "=============================================" -ForegroundColor Cyan
 
 # 检查 app.asar 并解包到 resources\app
@@ -207,7 +207,7 @@ $bundleEngine = @"
 
 $startMark
 // ========================================================
-// === Antigravity Chinese Localization Engine v3.11    ===
+// === Antigravity Chinese Localization Engine v4.0     ===
 // === Pure Sandboxed Bundle (Zero External Dependency) ===
 // ========================================================
 (function() {

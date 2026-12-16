@@ -38,7 +38,7 @@ namespace AntigravityChinesePackSetup
                     a.Equals("-h", StringComparison.OrdinalIgnoreCase) ||
                     a.Equals("/?", StringComparison.OrdinalIgnoreCase))
                 {
-                    Console.WriteLine("Antigravity Chinese Localization Pack Installer (v3.11 / 2.40.0+)");
+                    Console.WriteLine("Antigravity Chinese Localization Pack Installer (v4.0 / 2.41.1+)");
                     Console.WriteLine("Usage: Antigravity-Chinese-Pack-Setup.exe [options]");
                     Console.WriteLine("  (default)            Install localization and restart Antigravity");
                     Console.WriteLine("  --no-restart         Install without restarting Antigravity");
